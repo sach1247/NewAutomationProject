@@ -1,0 +1,33 @@
+16:26:50.156 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the mouse hover operation
+16:26:55.319 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has performed the double click operation
+16:27:05.634 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has drag and the drop the element
+16:27:32.555 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the slider on both the axis positive x and negative x
+16:27:32.595 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the single file on the webpage
+16:27:32.629 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the multiples files on the webpage
+16:27:32.643 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the all links on the webpage
+16:27:33.692 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has printed all the links which are on the webpage
+16:28:28.411 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got and count the broken links
+16:28:28.758 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - counted the static elements and print also
+16:28:28.836 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got the third column elements and its text also
+16:28:28.867 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the all cookies operation
+16:09:03.645 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - Entered name: Sachin
+16:09:03.764 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - Entered email: sachin1@gmail.com
+16:09:03.921 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - Entered phonr: 9322520983
+16:09:04.044 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - Entered address: Akurdi railway station pune
+16:09:04.080 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the total numbers of the radion btns
+16:09:04.098 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the female radio btn
+16:09:04.130 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has scrolled the page upto gender text
+16:09:04.146 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - total number of the checkboxes counted successfully on the webpage
+16:09:04.509 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the Checkbox
+16:09:04.655 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the dropDown option from the list
+16:09:04.674 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has scrolled before the datepicker
+16:09:41.547 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the datepicker operation
+16:09:45.355 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully handled the second datepicker on the webpage
+16:09:45.540 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the dynamic webtable demo
+16:09:48.662 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the confirmation alert
+16:09:49.043 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the mouse hover operation
+16:09:49.204 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has performed the double click operation
+16:09:49.599 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has drag and the drop the element
+16:09:56.477 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the slider on both the axis positive x and negative x
+16:09:56.607 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the single file on the webpage
+16:09:56.636 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the multiples files on the webpage

@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.NewAutomationProject.testCases.TC_001_RahulShettyHomeTest">
+      <class name="com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test">
         <methods>
-          <include name="tearDownBrowser"/>
+          <include name="BlogSpot_AutomationPractise_Page_Validation"/>
           <include name="setupData"/>
-          <include name="rahulShettyPageValidation"/>
+          <include name="tearDownBrowser"/>
         </methods>
-      </class> <!-- com.NewAutomationProject.testCases.TC_001_RahulShettyHomeTest -->
+      </class> <!-- com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

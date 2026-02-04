@@ -1,0 +1,33 @@
+10:24:10.506 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the total numbers of the checkBoxes on the Webtale
+10:24:11.126 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the radio button link
+10:24:11.201 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has counted the radio btns
+10:24:11.346 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has selected the first checkboxe on the webpage
+10:24:11.849 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the webtable link on the Webpage 
+10:24:11.900 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the total number of the webElements on the webpage
+10:24:12.005 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the specific data which are on the fourth column on the webtable are
+10:24:12.031 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the single data which are on the webtable of fith column
+10:24:12.145 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the second rows data which are on the webtable of the webpage
+10:24:12.162 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the size of the fifth column
+10:24:12.251 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the element btn on the webpage
+10:24:12.390 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the addition and average and min and max salary of the total salary on the webpage
+10:24:25.204 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has checked the broken links
+10:24:25.473 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has verified the links on the webpage
+10:24:25.584 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the widget link
+10:24:26.163 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the slider link
+10:24:26.697 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has handled the slider
+10:24:31.849 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the widget link again
+10:24:31.864 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - scroll the page till the bottom of the webpage
+10:29:39.778 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the webelement link webpage
+10:29:40.492 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the checkbox link
+10:29:40.627 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has cliked on the first plus on the webpage
+10:29:40.696 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the second plus on the Webpage
+10:29:40.772 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the third plus on the webpage
+10:29:40.791 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the total numbers of the checkBoxes on the Webtale
+10:29:41.365 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the radio button link
+10:29:41.427 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has counted the radio btns
+10:29:41.531 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has selected the first checkboxe on the webpage
+10:29:42.060 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the webtable link on the Webpage 
+10:29:42.108 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the total number of the webElements on the webpage
+10:29:42.205 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the specific data which are on the fourth column on the webtable are
+10:29:42.229 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the single data which are on the webtable of fith column
+10:29:42.341 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the second rows data which are on the webtable of the webpage

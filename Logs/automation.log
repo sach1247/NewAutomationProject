@@ -1,20 +1,33 @@
-11:19:15.598 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully has selected the second radion button
-11:19:15.879 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully got the size of all the checkBoxes
-11:19:16.334 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully has selected the all the last two checkboxes
-11:19:16.465 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully clicked on the alert
-11:19:16.542 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully has scrolled upto the webtable text
-11:19:16.583 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully got the size of the WebTable
-11:19:17.633 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully got the size of the Webtable
-11:19:17.664 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully got the specific data from the webtable and printed it successfully
-11:19:48.454 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully got the values which is belongs to the specific column value
-11:19:48.482 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully has scrolled uptp the text of mouse Hover
-11:19:51.153 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully has performed the mouse hover action using the actions class on the webpage
-11:19:51.194 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully got the total numbers of the links on the webtable
-11:19:51.728 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully got the text of the links on the webpage
-11:19:51.756 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully got the cookies and its values which are on the webpage
-11:19:51.813 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully has switched into the frame
-11:19:52.128 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully clicked on the courses link on the webtable
-11:20:23.446 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully has checked the broken links on the webpage
-11:20:23.456 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully has verified the broken links on the webpage
-11:20:23.503 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully has scrolled the page till the bottom of it
-11:21:23.556 [main] INFO  com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test - successfully handled the last column and count the addition and the average of that
+16:09:56.652 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the all links on the webpage
+16:09:57.646 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has printed all the links which are on the webpage
+16:11:46.322 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got and count the broken links
+16:11:46.569 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - counted the static elements and print also
+16:11:46.634 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got the third column elements and its text also
+16:11:46.669 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the all cookies operation
+16:11:46.927 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - Entered name: Rahul
+16:11:46.989 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - Entered email: rahul@gmail.com
+16:11:47.059 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - Entered phonr: 9876543210
+16:11:47.132 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - Entered address: Hinjewadi phase 1 pune
+16:11:47.141 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the total numbers of the radion btns
+16:11:47.149 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the female radio btn
+16:11:47.164 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has scrolled the page upto gender text
+16:11:47.175 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - total number of the checkboxes counted successfully on the webpage
+16:11:47.390 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the Checkbox
+16:11:47.490 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the dropDown option from the list
+16:11:47.503 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has scrolled before the datepicker
+16:11:51.065 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the datepicker operation
+16:11:54.784 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully handled the second datepicker on the webpage
+16:11:55.036 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the dynamic webtable demo
+16:11:58.109 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the confirmation alert
+16:11:58.475 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the mouse hover operation
+16:11:58.666 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has performed the double click operation
+16:11:58.962 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has drag and the drop the element
+16:12:05.886 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the slider on both the axis positive x and negative x
+16:12:05.955 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the single file on the webpage
+16:12:06.013 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the multiples files on the webpage
+16:12:06.037 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the all links on the webpage
+16:12:06.892 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has printed all the links which are on the webpage
+16:13:18.538 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got and count the broken links
+16:13:18.787 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - counted the static elements and print also
+16:13:18.850 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got the third column elements and its text also
+16:13:18.870 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the all cookies operation

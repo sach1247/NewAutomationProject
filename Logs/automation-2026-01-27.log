@@ -1,0 +1,32 @@
+15:14:20.827 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the dynamic webtable demo
+15:14:23.942 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the confirmation alert
+15:14:24.142 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has opend the new window and got the title and the current page url
+15:14:34.508 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the mouse hover operation
+15:14:39.683 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has performed the double click operation
+15:14:50.044 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has drag and the drop the element
+15:15:16.999 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the slider on both the axis positive x and negative x
+15:15:17.050 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the single file on the webpage
+15:15:17.087 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the multiples files on the webpage
+15:15:17.105 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the all links on the webpage
+15:15:18.323 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has printed all the links which are on the webpage
+15:16:08.108 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got and count the broken links
+15:16:08.374 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - counted the static elements and print also
+15:16:08.443 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got the third column elements and its text also
+15:16:08.474 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the all cookies operation
+15:26:19.098 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the name into the field
+15:26:19.310 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the email field
+15:26:19.395 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the phone number into the field
+15:26:19.520 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the address into the field
+15:26:19.568 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the total numbers of the radion btns
+15:26:19.604 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the female radio btn
+15:26:19.635 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has scrolled the page upto gender text
+15:26:19.649 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - total number of the checkboxes counted successfully on the webpage
+15:26:19.977 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the Checkbox
+15:26:20.113 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the dropDown option from the list
+15:26:20.139 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has scrolled before the datepicker
+15:26:51.491 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the datepicker operation
+15:26:55.252 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully handled the second datepicker on the webpage
+15:26:55.523 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the dynamic webtable demo
+15:26:58.731 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the confirmation alert
+15:26:59.236 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has opend the new window and got the title and the current page url
+15:27:09.635 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the mouse hover operation

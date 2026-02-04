@@ -1,0 +1,32 @@
+16:13:20.898 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the single file on the webpage
+16:13:20.941 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the multiples files on the webpage
+16:13:20.956 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the all links on the webpage
+16:13:22.010 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has printed all the links which are on the webpage
+16:14:36.219 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got and count the broken links
+16:14:36.510 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - counted the static elements and print also
+16:14:36.593 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got the third column elements and its text also
+09:59:36.925 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the name into the field
+09:59:37.116 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the email field
+09:59:37.284 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the phone number into the field
+09:59:37.466 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the address into the field
+09:59:37.558 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the total numbers of the radion btns
+09:59:37.572 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the female radio btn
+09:59:37.604 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has scrolled the page upto gender text
+09:59:37.620 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - total number of the checkboxes counted successfully on the webpage
+09:59:37.966 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the Checkbox
+09:59:38.141 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the dropDown option from the list
+09:59:38.166 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has scrolled before the datepicker
+10:00:12.310 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the datepicker operation
+10:00:16.215 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully handled the second datepicker on the webpage
+10:00:16.438 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the dynamic webtable demo
+10:00:19.579 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the confirmation alert
+10:00:20.049 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has opend the new window and got the title and the current page url
+10:00:30.443 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the mouse hover operation
+10:00:35.650 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has performed the double click operation
+10:00:46.107 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has drag and the drop the element
+10:01:12.978 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the slider on both the axis positive x and negative x
+10:01:13.023 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the single file on the webpage
+10:01:13.059 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has upload the multiples files on the webpage
+10:01:13.080 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the all links on the webpage
+10:01:14.219 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has printed all the links which are on the webpage
+10:02:24.713 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has got and count the broken links

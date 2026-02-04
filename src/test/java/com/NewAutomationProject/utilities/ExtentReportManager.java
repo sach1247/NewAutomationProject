@@ -5,6 +5,7 @@ import java.io.File;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.List;
+import java.util.TimeZone;
 
 import org.testng.ITestContext;
 import org.testng.ITestListener;
@@ -31,10 +32,15 @@ public class ExtentReportManager implements ITestListener {
 	public void onStart(ITestContext testContext)
 	{
 		
-		String timeStamp =new SimpleDateFormat("yyyy.MM.dd.HH.mm.ss").format(new Date());
-		reportName="Test-Report-"+timeStamp+".html";
-		sparkReporter =new ExtentSparkReporter(".\\Reports\\"+reportName);
 		
+		SimpleDateFormat sdf = new SimpleDateFormat("yyyy.MM.dd.HH.mm.ss");
+		sdf.setTimeZone(TimeZone.getTimeZone("Asia/Kolkata"));
+		String timeStamp = sdf.format(new Date());
+
+		// Create report name
+		reportName = "Test-Report-" + timeStamp + ".html";
+		sparkReporter = new ExtentSparkReporter(".\\Reports\\" + reportName);
+	
 		sparkReporter.config().setDocumentTitle("Automation Report");  //title of report
 		sparkReporter.config().setReportName("Functional Testing");    // name of the report
 		sparkReporter.config().setTheme(Theme.DARK);
@@ -42,7 +48,7 @@ public class ExtentReportManager implements ITestListener {
 		
 		extent=new ExtentReports();
 		extent.attachReporter(sparkReporter);
-		extent.setSystemInfo("Application","RahulShettyAcademyPracticePage");
+		extent.setSystemInfo("Application", "https://testautomationpractice.blogspot.com/");
 		extent.setSystemInfo("Module","AllModules");
 		extent.setSystemInfo("Sub Modue","Customers");
 		extent.setSystemInfo("UserName","Sachin");

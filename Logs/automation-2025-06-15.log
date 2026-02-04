@@ -1,0 +1,32 @@
+17:15:13.395 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has entered the username
+17:15:14.273 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has entered the password
+17:15:14.470 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has clicked on the login btn
+17:20:59.829 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has clicked on the login button
+17:21:00.657 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has entered the username
+17:21:01.178 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has entered the password
+17:21:01.296 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has clicked on the login btn
+17:21:01.374 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has entered product name
+17:34:49.067 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has clicked on the login button
+17:34:50.336 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has entered the username
+17:34:50.642 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has entered the password
+17:34:50.766 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has clicked on the login btn
+17:35:35.565 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has clicked on the login button
+17:35:36.590 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has entered the username
+17:35:36.876 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has entered the password
+17:35:36.979 [main] INFO  com.NewAutomationProject.testCases.TC_001_InvetoLogin_Test - successfully has clicked on the login btn
+17:33:27.744 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the username in the field:student
+17:33:27.852 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the password in the field:Password123
+17:33:27.981 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the username in the field:students
+17:33:28.047 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the password in the field:Password123
+17:33:28.185 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the username in the field:student
+17:33:28.270 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the password in the field:Password123
+17:33:28.399 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the username in the field:stu
+17:33:28.486 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the password in the field:Password
+17:41:08.511 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the username in the field:student
+17:41:08.635 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the password in the field:Password123
+17:41:08.842 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the username in the field:students
+17:41:08.969 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the password in the field:Password123
+17:41:09.126 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the username in the field:student
+17:41:09.220 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the password in the field:Password123
+17:41:09.373 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the username in the field:stu
+17:41:09.474 [main] INFO  com.NewAutomationProject.testCases.TC_001_PracctiseTestAutomationFor_Data_Driven_Testing_Demo_Test - successfully has entered the password in the field:Password

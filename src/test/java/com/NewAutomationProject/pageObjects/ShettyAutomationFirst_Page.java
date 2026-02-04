@@ -84,7 +84,8 @@ public class ShettyAutomationFirst_Page {
 	@FindBy(xpath="//a[text()='Open Tab']")
 	WebElement opentabs;
 	
-	
+	@FindBy(xpath="//*[@id=\"name\"]")
+	WebElement enterName;
 	
 	@FindBy(xpath="//input[@id='alertbtn']")
 	WebElement alertBtn;
@@ -175,9 +176,11 @@ public class ShettyAutomationFirst_Page {
 	public void getTitle()
 	{
 		
-		String title=driver.getTitle();
+		String actualTitle=driver.getTitle();
 		
-		System.out.println("title of the webpage is:"+title);
+		System.out.println("title of the webpage is:"+actualTitle);
+		
+		Assert.assertEquals(actualTitle, "Practice Page", "Page title does not match!");
 	}
 	
 	
@@ -195,8 +198,11 @@ public class ShettyAutomationFirst_Page {
 			System.out.println("text is displaying on the webpage");
 		}
 		else {
+			
 			System.out.println("text is not displaying on the webpage");
 		}
+		 Assert.assertTrue(textDisp, "Expected text is not displayed on the webpage.");
+
 	}
 	
 	
@@ -215,13 +221,13 @@ public class ShettyAutomationFirst_Page {
 			
 			System.out.println("Home Button is disabled");
 		}
+		//Assert.assertTrue(false, "Failing test case intentionally");
 		
 	}
 	
 	
 	
-	
-	
+
 	
 	public void radioBtnOperation()
 
@@ -256,6 +262,15 @@ public class ShettyAutomationFirst_Page {
 			
 			System.out.println("successfullu selected the option first of the dropdown");
 		}
+		
+		
+		
+		public void enterNameTextDemo(String name)
+		{
+			
+			enterName.sendKeys(name);
+		}
+		
 		
 		
 		public void checkboxesHandling()
@@ -337,8 +352,11 @@ public class ShettyAutomationFirst_Page {
 			}
 		}
 		
+		
 		public void thirdColumnText()
 		{
+			
+			
 			for(WebElement ele:thirdColumnText)
 			{
 				String ThirdColumnText=ele.getText();
@@ -346,6 +364,7 @@ public class ShettyAutomationFirst_Page {
 				System.out.println("text which are in the third column of the Webtable:"+ThirdColumnText);
 			}
 		}
+		
 		
 		public void specificDataWebT()
 		{
@@ -580,6 +599,7 @@ public class ShettyAutomationFirst_Page {
 		    	
 		    }
 }
+
 
 
 

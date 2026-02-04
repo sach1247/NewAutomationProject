@@ -7,11 +7,11 @@
 	
   <test thread-count="5" name="Test">
 	  
-	  <parameter name="browser" value="edge"></parameter>
+	  <parameter name="browser" value="chrome"></parameter>
 	  <parameter name="os" value="Windows"></parameter>
-	
+		
     <classes>
-	      <class name="com.NewAutomationProject.testCases.TC_001_RahulShettyPage_Test"/>
+	      <class name="com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test"/>
     </classes>
     
   </test> <!-- Test -->

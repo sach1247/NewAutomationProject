@@ -1,0 +1,32 @@
+19:31:51.988 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the address into the field
+19:31:52.035 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the total numbers of the radion btns
+19:31:52.084 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the female radio btn
+19:31:52.128 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has scrolled the page upto gender text
+19:31:52.151 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - total number of the checkboxes counted successfully on the webpage
+19:31:52.469 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the Checkbox
+19:31:52.598 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the dropDown option from the list
+19:32:20.821 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the datepicker operation
+19:32:24.442 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully handled the second datepicker on the webpage
+19:32:24.682 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the dynamic webtable demo
+19:32:27.789 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the confirmation alert
+19:32:28.026 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has opend the new window and got the title and the current page url
+19:37:10.539 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the name into the field
+19:37:10.703 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the email field
+19:37:10.845 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the phone number into the field
+19:37:10.990 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the address into the field
+19:37:11.014 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the total numbers of the radion btns
+19:37:11.032 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the female radio btn
+19:37:11.061 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has scrolled the page upto gender text
+19:37:11.086 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - total number of the checkboxes counted successfully on the webpage
+19:37:11.450 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the Checkbox
+19:37:11.574 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has selected the dropDown option from the list
+19:37:39.787 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the datepicker operation
+19:37:43.438 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully handled the second datepicker on the webpage
+19:37:43.719 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the dynamic webtable demo
+19:37:46.830 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has handled the confirmation alert
+19:37:46.998 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has opend the new window and got the title and the current page url
+19:51:04.581 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the name into the field
+19:51:04.694 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the email field
+19:51:04.771 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the phone number into the field
+19:51:04.893 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has entered the address into the field
+19:51:04.936 [main] INFO  com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test - successfully has count the total numbers of the radion btns

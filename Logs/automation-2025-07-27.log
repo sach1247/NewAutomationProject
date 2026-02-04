@@ -1,0 +1,32 @@
+15:05:12.592 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has entered the message
+15:05:23.001 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has placed the order
+15:05:25.257 [TestNG-tests-2] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - Successfully has clicked on the login link to open the login page
+15:05:25.491 [TestNG-tests-2] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has Entered the email in field
+15:05:25.641 [TestNG-tests-2] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has Entered the password in the field
+15:05:25.735 [TestNG-tests-2] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - Successfully has loged into Application
+15:07:45.053 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - Successfully has clicked on the login link to open the login page
+15:07:46.327 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - successfully has Entered the email in field
+15:07:46.473 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - successfully has Entered the password in the field
+15:07:49.320 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - Successfully has loged into Application
+15:07:56.827 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - Successfully has clicked on the login link to open the login page
+15:07:57.028 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has Entered the email in field
+15:07:57.336 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has Entered the password in the field
+15:07:57.459 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - Successfully has loged into Application
+15:08:01.076 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has clicked on the product link
+15:08:01.134 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has scrolled upto the all product text
+15:08:02.693 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has clicked on the addto cart functionality
+15:08:02.748 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has got the text of the price
+15:08:02.994 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has added the product into the cart
+15:08:05.022 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has view the cart link
+15:08:06.433 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has proceed checkout link
+15:08:06.467 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has scrolled the page upto total amount
+15:08:06.645 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has entered the message
+15:08:07.492 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_002_AutomationExerciseProduct_Test - successfully has placed the order
+15:10:23.442 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - Successfully has clicked on the login link to open the login page
+15:10:23.875 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - successfully has Entered the email in field
+15:10:23.980 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - successfully has Entered the password in the field
+15:10:26.514 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - Successfully has loged into Application
+15:23:18.731 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - Successfully has clicked on the login link to open the login page
+15:23:18.858 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - successfully has Entered the email in field
+15:23:18.960 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - successfully has Entered the password in the field
+15:23:21.186 [TestNG-tests-1] INFO  com.NewAutomationProject.testCases.TC_001_AutomationExerciseLogin_Test - Successfully has loged into Application

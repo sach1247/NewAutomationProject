@@ -1,15 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Suite">
-    <test name="Smoke Test">
+<suite name="GroupSuite">
+    <test name="RunSmokeGroup">
+        <parameter name="browser" value="chrome"/>
         <groups>
             <run>
-                <include name="smoke"/>  <!-- Runs only smoke tests -->
-                <exclude name="regression"/> <!-- Excludes regression tests -->
+                <include name="smoke"/>
             </run>
         </groups>
         <classes>
-            <class name="com.NewAutomationProject.testCases.TC_001_RahulShettyHomeTest"/>
+            <class name="com.NewAutomationProject.testCases.TC_001_BlogSpot_AutomationPractise_Test"/>
         </classes>
     </test>
 </suite>

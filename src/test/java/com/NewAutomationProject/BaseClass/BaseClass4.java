@@ -58,15 +58,15 @@ driver.quit();
 
 
 //DataProvider is used to achieve the data driven testing
-@DataProvider(name="loginData")
-public String[][] loginDataProvider() {
-    String data[][] = {
-    		{"Admin", "admin123"},   // First test case with valid credentials
-            {"User1", "password1"},  // Second test case with another user
-            {"User2", "password2"}   // third test case withh another user
-    };
-    return data;
-}
+//@DataProvider(name="loginData")
+//public String[][] loginDataProvider() {
+ //   String data[][] = {
+    		//{"Admin", "admin123"},   // First test case with valid credentials
+            //{"User1", "password1"},  // Second test case with another user
+            //{"User2", "password2"}   // third test case withh another user
+   // };
+    //return data;
+//}
 
 
 //screenshot code to get the screenshots if any test has got failed.

@@ -1,0 +1,33 @@
+13:14:49.154 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has selected the first checkboxe on the webpage
+13:14:49.855 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the webtable link on the Webpage 
+13:14:49.912 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the total number of the webElements on the webpage
+13:14:50.085 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the specific data which are on the fourth column on the webtable are
+13:14:50.138 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the single data which are on the webtable of fith column
+13:14:50.315 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the second rows data which are on the webtable of the webpage
+13:14:50.345 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the size of the fifth column
+13:14:50.526 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the element btn on the webpage
+13:14:50.721 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the addition and average and min and max salary of the total salary on the webpage
+13:15:11.433 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has checked the broken links
+13:15:11.836 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has verified the links on the webpage
+13:15:12.052 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the widget link
+13:15:13.454 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the datepicker link
+13:15:18.792 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the datePicker Text
+13:18:15.798 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the webelement link webpage
+13:18:16.829 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the checkbox link
+13:18:17.102 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has cliked on the first plus on the webpage
+13:18:17.235 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the second plus on the Webpage
+13:18:17.381 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the third plus on the webpage
+13:18:17.426 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the total numbers of the checkBoxes on the Webtale
+13:18:18.144 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the radio button link
+13:18:18.202 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has counted the radio btns
+13:18:18.448 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has selected the first checkboxe on the webpage
+13:18:19.204 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the webtable link on the Webpage 
+13:18:19.259 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the total number of the webElements on the webpage
+13:18:19.446 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the specific data which are on the fourth column on the webtable are
+13:18:19.491 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the single data which are on the webtable of fith column
+13:18:19.656 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the second rows data which are on the webtable of the webpage
+13:18:19.684 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the size of the fifth column
+13:18:19.838 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the element btn on the webpage
+13:18:20.053 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the addition and average and min and max salary of the total salary on the webpage
+13:18:38.953 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has checked the broken links
+13:18:39.452 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has verified the links on the webpage

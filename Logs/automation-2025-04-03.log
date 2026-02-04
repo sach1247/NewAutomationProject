@@ -1,0 +1,35 @@
+14:39:41.569 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the checkbox link
+14:39:41.693 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has cliked on the first plus on the webpage
+14:39:41.777 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the second plus on the Webpage
+14:39:41.797 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the total numbers of the checkBoxes on the Webtale
+14:39:47.968 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has selected the required checkboxeson the Webpage
+14:39:48.082 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the form link
+14:39:48.595 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the login link on the webpage
+14:39:48.749 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has entered the username
+14:39:48.898 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has entered the password
+14:39:49.094 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has loged in
+14:39:49.228 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - clicked on the dropDown
+14:44:17.493 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the webelement link webpage
+14:44:17.939 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the checkbox link
+14:44:18.077 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has cliked on the first plus on the webpage
+14:44:18.167 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the second plus on the Webpage
+14:44:18.251 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the third plus on the webpage
+14:44:18.273 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the total numbers of the checkBoxes on the Webtale
+14:45:32.470 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the webelement link webpage
+14:45:33.012 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the checkbox link
+14:45:33.109 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has cliked on the first plus on the webpage
+14:45:33.202 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the second plus on the Webpage
+14:45:33.288 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the third plus on the webpage
+14:45:33.310 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the total numbers of the checkBoxes on the Webtale
+14:46:47.350 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the webelement link webpage
+14:46:47.901 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the checkbox link
+14:46:48.017 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has cliked on the first plus on the webpage
+14:46:48.108 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the second plus on the Webpage
+14:46:48.202 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the third plus on the webpage
+14:46:48.224 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the total numbers of the checkBoxes on the Webtale
+14:51:18.822 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the webelement link webpage
+14:51:19.598 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the checkbox link
+14:51:19.709 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has cliked on the first plus on the webpage
+14:51:19.801 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the second plus on the Webpage
+14:51:19.886 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the third plus on the webpage
+14:51:19.910 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has count the total numbers of the checkBoxes on the Webtale

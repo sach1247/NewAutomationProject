@@ -1,0 +1,33 @@
+14:34:37.762 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has entered the password
+14:34:40.330 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has clicked on the login button
+15:14:58.889 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the page upto the search page
+15:14:59.194 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has clicked on the web input link on a webpage
+15:15:04.780 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the page upto clear input btn on webpage
+15:15:05.096 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has entered the date into the datePicker
+15:15:06.875 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has backed the page
+15:15:10.879 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has load the page for four second
+15:15:15.097 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has clicked on the login page link
+15:15:15.130 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the upto the practise text
+15:15:15.263 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has entered the username
+15:15:15.692 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has entered the password
+15:16:14.212 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the page upto the search page
+15:16:52.677 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the page upto the search page
+15:16:55.929 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has clicked on the web input link on a webpage
+15:16:55.971 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the page upto clear input btn on webpage
+15:16:56.257 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has entered the date into the datePicker
+15:16:58.071 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has backed the page
+15:17:02.082 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has load the page for four second
+15:17:05.466 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has clicked on the login page link
+15:17:05.517 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the upto the practise text
+15:17:05.770 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has entered the username
+15:17:06.328 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has entered the password
+15:17:06.437 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has clicked on the login button
+15:17:10.423 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has backed the page in a browser history
+15:17:14.425 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has load the page for four second
+15:18:31.340 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the page upto the search page
+15:18:35.169 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has clicked on the web input link on a webpage
+15:18:35.209 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the page upto clear input btn on webpage
+15:18:35.489 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has entered the date into the datePicker
+15:18:37.911 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has backed the page
+15:18:41.912 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has load the page for four second
+15:22:17.684 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the page upto the search page

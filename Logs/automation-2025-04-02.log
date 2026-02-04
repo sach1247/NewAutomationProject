@@ -1,0 +1,38 @@
+10:54:21.494 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has clicked on the login page link
+10:55:56.341 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the page upto the search page
+11:05:39.952 [main] INFO  com.NewAutomationProject.testCases.TC_001_ExpandingTestingInputDemo_Test - successfully has scrolled the page upto the search page
+12:49:39.323 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - clicked on the dropDown
+12:59:31.544 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - clicked on the dropDown
+12:59:31.802 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the alert demo
+12:59:31.913 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the prompt alert
+13:03:51.909 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - clicked on the dropDown
+13:03:52.209 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the alert demo
+13:03:52.334 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the prompt alert
+13:03:52.376 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has handled the alert in a selenium
+13:30:17.595 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - clicked on the dropDown
+13:30:17.820 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the alert demo
+13:30:17.929 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the prompt alert
+13:30:17.964 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has handled the alert in a selenium
+13:34:35.951 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - clicked on the dropDown
+13:34:36.666 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the alert demo
+13:34:36.802 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the prompt alert
+13:34:36.833 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has handled the alert in a selenium
+13:34:37.583 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the frame link
+13:34:37.645 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has switched into the frame
+13:34:37.733 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the text on the webpage
+13:41:53.688 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - clicked on the dropDown
+13:41:53.955 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the alert demo
+13:41:54.068 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the prompt alert
+13:41:54.105 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has handled the alert in a selenium
+13:41:54.673 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the frame link
+13:41:54.735 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has switched into the frame
+13:41:54.830 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the text on the webpage
+13:43:01.813 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - clicked on the dropDown
+13:43:02.091 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the alert demo
+13:43:02.219 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the prompt alert
+13:43:02.250 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has handled the alert in a selenium
+13:43:02.600 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the frame link
+13:43:02.657 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has switched into the frame
+13:43:02.737 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has got the text on the webpage
+13:46:29.037 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - clicked on the dropDown
+13:46:29.284 [main] INFO  com.NewAutomationProject.testCases.TC_001_TutorialsPoint_Test - successfully has clicked on the alert demo
